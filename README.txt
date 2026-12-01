@@ -4,7 +4,7 @@ AEROSENSE — AQI PREDICTION SYSTEM 2.0
 
 Experience the AeroSense AQI Prediction System:
 
-👉 [Open AeroSense Live Dashboard](https://aerosense-aqi-prediction-mwqupl8vrlvipwu6ytjkrq.streamlit.app/)
+👉(https://aerosense-aqi-prediction-mwqupl8vrlvipwu6ytjkrq.streamlit.app/)
 
 WHAT IS INCLUDED
 - app.py: Streamlit web application with 3 sections
